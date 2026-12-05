@@ -26,14 +26,25 @@ import '../styles/index.css';
 
         <main class="about">
             <h1 class="accent">Do/Will not interact list.</h1>
-            <p>People listed here should not interact with me at all. Everyone I've blocked online is also included but not listed.</p>
-            <p>If you think you're listed here but not sure, assume you're listed anyways.</p>
-            <p>In some cases you may be exempted from this DNI list subject to stingy vibe checks. If you wish to ask if you are exempted, send me a message on any of my listed socials. If you are in fact not exempted, I won't block you instantly if you asked nicely.</p>
-            <p>Temporary exemption is given automatically in these following cases. Do note that these exemptions does not last forever, they expire when not applicable anymore.</p>
-            <ul>
-              <li>I reached out to you first or it's reasonable beyond doubt that I have considered you being in DNI. (ie. me dming you when clearly you on DNI)</li>
-              <li>One off occurrences. (ie. Group project, forced interactions)</li>
-            </ul>
+            <p>If you fall under this list, please don't interact with me. Anyone I've blocked online is automatically included too, even if you aren't named here.</p>
+            <p>If you're unsure whether this applies to you, assume it does.</p>
+            <FAQQuestion>
+                <Fragment slot="question">Exemptions</Fragment>
+                <Fragment slot="answer">
+                  <ul>
+                    <li>
+                      <strong>By request:</strong> I sometimes grant exemptions after a somewhat stingy vibe check. You can message me on any of my listed socials to ask if it's a no, I won't insta-block you as long as you asked politely.
+                    </li>
+                    <li>
+                    <strong>Temporary exemptions:</strong> These happen automatically and expire once the situation is over:
+                      <ul>
+                        <li>I reached out to you first, or it's obvious beyond a reasonable doubt that I already accounted for your DNI status (e.g. DMing you when you're clearly on DNI).</li>
+                        <li>One-off or unavoidable situations (e.g. group projects, forced interactions).</li>
+                      </ul>
+                    </li>
+                  </ul>
+                </Fragment>
+            </FAQQuestion>
 
             <FAQQuestion>
                 <Fragment slot="question">Basic DNI Criteria</Fragment>
