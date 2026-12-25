@@ -116,6 +116,13 @@ import FAQQuestion from "../components/faq-question.astro";
       </FAQQuestion>
 
       <FAQQuestion>
+        <Fragment slot="question">What happened to your Instagram account?</Fragment>
+        <Fragment slot="answer">
+          <p>Thing was locked and demanded a face scan and ID. Which I refused to do. <a href="https://www.reddit.com/r/linux/comments/1rshc1f" class="accent" target="_blank" rel="noopener noreferrer">Meta is also lobbying the government to force age verification.</a></p>
+        </Fragment> 
+      </FAQQuestion>
+
+      <FAQQuestion>
         <Fragment slot="question">Why do you block so many people?</Fragment>
         <Fragment slot="answer">
           <p>I don't really like most people, they don't really match my personality most of the time.</p>
@@ -164,12 +171,14 @@ import FAQQuestion from "../components/faq-question.astro";
         </Fragment>
       </FAQQuestion>
 
+      <!-- IG got locked, N/A now
       <FAQQuestion>
         <Fragment slot="question">Why is your IG private now?</Fragment>
         <Fragment slot="answer">
           <p>Getting rid of the room wide DNIs spying on me when they are explicitly excluded.</p>
         </Fragment>
       </FAQQuestion>
+      -->
 
       <FAQQuestion>
         <Fragment slot="question">Why did I get unfollowed / have my follow request rejected?</Fragment>
